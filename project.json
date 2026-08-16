@@ -1,0 +1,17 @@
+{
+  "number": 449,
+  "name": "adobe-assets-explorer",
+  "title": "Adobe Assets Explorer",
+  "niche": "campaign asset metadata system",
+  "target_user": "creative teams",
+  "primary_skill": "Adobe Creative Suite",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "design",
+  "kind": "design",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for campaign asset metadata system.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain adobe-assets addresses campaign asset metadata system; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 45,
+  "workflow_index": 9
+}
